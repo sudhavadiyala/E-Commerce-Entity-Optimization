@@ -17,6 +17,6 @@ public class SubCategory extends BaseModel{
     private String description;
 
     @ManyToOne
-    @JoinColumn(name = "sub_category_id")
+    @JoinColumn(name = "category_id")
     private Category category;
 }
