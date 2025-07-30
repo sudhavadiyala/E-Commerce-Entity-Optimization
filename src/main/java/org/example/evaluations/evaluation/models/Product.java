@@ -25,7 +25,7 @@ public class Product extends BaseModel {
     private Category category;
 
     @OneToMany(mappedBy = "product")
-    @Fetch(FetchMode.JOIN)
+    @Fetch(FetchMode.SUBSELECT)
     private List<Image> images;
 
 

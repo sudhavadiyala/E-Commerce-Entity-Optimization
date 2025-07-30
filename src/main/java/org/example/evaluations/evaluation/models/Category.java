@@ -2,6 +2,7 @@ package org.example.evaluations.evaluation.models;
 
 import java.util.List;
 
+import org.hibernate.annotations.BatchSize;
 import org.hibernate.annotations.Fetch;
 import org.hibernate.annotations.FetchMode;
 
@@ -23,6 +24,7 @@ public class Category extends BaseModel {
     private List<Product> productList;
 
     @OneToMany(mappedBy = "category")
-    @Fetch(FetchMode.JOIN)
+    @Fetch(FetchMode.SELECT)
+    @BatchSize(size=3)
     private List<SubCategory> subCategories;
 }
