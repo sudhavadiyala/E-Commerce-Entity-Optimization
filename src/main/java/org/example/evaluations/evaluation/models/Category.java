@@ -20,7 +20,7 @@ public class Category extends BaseModel {
     private String title;
 
     @OneToMany(mappedBy = "category")
-    //@Fetch(FetchMode.JOIN)
+    @Fetch(FetchMode.SUBSELECT)
     private List<Product> productList;
 
     @OneToMany(mappedBy = "category")
