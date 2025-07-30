@@ -16,7 +16,7 @@ public class Image extends BaseModel{
     private Long sizeInKb;
 
     @ManyToOne
-    @JoinColumn(name = "image_id")
+    @JoinColumn(name = "product_id")
     private Product product;
 
     private String descriptiveName;
