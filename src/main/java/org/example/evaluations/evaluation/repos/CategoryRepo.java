@@ -10,14 +10,12 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface CategoryRepo extends JpaRepository<Category, Long>{
     
-    @Query("Select c.title from Category c where c.id = ?1")
+    //@Query("Select c.title from Category c where c.id = ?1")
     // ("Select p.name from Product where p.category.id = ?1")
     // ("Select p.name from Images where p.category.id = ?1")
-    @Override
-    default Optional<Category> findById(Long id);
-
-    @Query("Select c.title, c.subCategories from Category c where c.id = ?1")
-    public void getNamesOfAllCategoriesAndTheirSubCategories(Long Id);
+    
+    //@Query("Select c.title, c.subCategories from Category c where c.id = ?1")
+    //public void getNamesOfAllCategoriesAndTheirSubCategories(Long Id);
 
 
 }
